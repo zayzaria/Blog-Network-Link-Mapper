@@ -42,12 +42,12 @@ Made by Tiza, who has been building websites since 1996.
 
 **My blogs**
 - [Queen of France](https://www.queen-of-france.com/): AI prompt generator tools
-- [Magi Chef](https://magi-chef.blogspot.com/): recipes and the grocery-to-dinner Recipe Builder
-- [Magi Gamer](https://magi-gamer.blogspot.com/): free arcade and puzzle games
+- [Magi Chef](https://www.magi-chef.com/): recipes and the grocery-to-dinner Recipe Builder
+- [Magi Gamer](https://www.magi-gamer.com/): free arcade and puzzle games
 - [DNS Tools](https://dns-tools.blogspot.com/): DNS, WHOIS and network tools
 - [Social Link Banners](https://social-link-banners.blogspot.com/): social and AI link banners
 - [One Page Wonders](https://one-page-wonders.blogspot.com/): one-page calculators and tools
-- [Tutu Ballerina](https://tutu-ballerina.blogspot.com/): ballet
+- [Tutu Ballerina](https://www.tutu-ballerina.com/): ballet
 - [Ballerina Pointes](https://ballerina-pointe-shoes.blogspot.com/): pointe shoes
 
 **Find me**
